@@ -1,0 +1,9 @@
+node_modules
+.env
+npm-debug.log
+.DS_Store
+*.ogg
+*.log
+check_meta.js
+database.sqlite
+
